@@ -1,5 +1,8 @@
 # 🏦 Bank Policy RAG Chatbot
 
+<img width="1679" height="907" alt="Screenshot 2026-03-18 010459" src="https://github.com/user-attachments/assets/b4e5fa9d-dbbe-4f1a-b374-9142f4a95a42" />
+
+
 A fully local, privacy-first chatbot that answers questions from bank policy documents using Retrieval-Augmented Generation (RAG). No API keys. No data leaves your machine.
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
